@@ -1,0 +1,87 @@
+# Proyectos que aparecen en la portada, en este orden.
+#
+# url: página del proyecto.
+#   - Si empieza por "/" es una página de este sitio y se le antepone el idioma
+#     (/amenaza-teuton/ -> /en/amenaza-teuton/ en inglés).
+#   - Si es una URL completa (https://...) se usa tal cual, p. ej. otro
+#     repositorio con GitHub Pages: https://josueca.github.io/otro-repo/
+# descarga / codigo / moddb: enlaces opcionales que salen como botones en la tarjeta.
+# titulo / descripcion: por idioma; si falta uno se usa el español.
+# menu: nombre corto para el menú lateral, por idioma (opcional; si falta se usa titulo).
+
+- id: amenaza-teuton
+  imagen: /capturas/AMENAZA_TEUTON.png
+  url: /amenaza-teuton/
+  descarga: https://github.com/JosueCA/La-Amenaza-Teuton/releases
+  codigo: https://github.com/JosueCA/La-Amenaza-Teuton
+  moddb: https://www.moddb.com/mods/la-amenaza-teuton
+  etiquetas: [Imperivm, Mod, Full HD, Linux/Wine]
+  menu:
+    es: "La Amenaza Teutón"
+    en: "The Teuton Threat"
+    de: "Die Teutonen-Bedrohung"
+    fr: "La Menace Teutonne"
+    it: "La Minaccia Teutone"
+  titulo:
+    es: "Imperivm 1 - La Amenaza Teutón + Parche Full HD"
+    en: "Imperivm 1 - The Teuton Threat + Full HD Patch"
+    de: "Imperivm 1 - Die Teutonen-Bedrohung + Full-HD-Patch"
+    fr: "Imperivm 1 - La Menace Teutonne + patch Full HD"
+    it: "Imperivm 1 - La Minaccia Teutone + patch Full HD"
+  descripcion:
+    es: "Mod y parche Full HD para Imperivm - La Guerra de las Galias: resoluciones hasta 1920×1080, nueva IA, cambios en unidades, mapas aleatorios, cinco idiomas y soporte para Linux/Wine."
+    en: "Mod and Full HD patch for Imperivm - La Guerra de las Galias: resolutions up to 1920×1080, new AI, unit changes, random maps, five languages and Linux/Wine support."
+    de: "Mod und Full-HD-Patch für Imperivm - La Guerra de las Galias: Auflösungen bis 1920×1080, neue KI, Einheitenänderungen, Zufallskarten, fünf Sprachen und Linux/Wine-Unterstützung."
+    fr: "Mod et patch Full HD pour Imperivm - La Guerra de las Galias : résolutions jusqu'à 1920×1080, nouvelle IA, unités modifiées, cartes aléatoires, cinq langues et support Linux/Wine."
+    it: "Mod e patch Full HD per Imperivm - La Guerra de las Galias: risoluzioni fino a 1920×1080, nuova IA, modifiche alle unità, mappe casuali, cinque lingue e supporto Linux/Wine."
+
+- id: fo2plus
+  imagen: /capturas/fo2plus/FO2PLUS.jpg
+  url: /fo2plus/
+  moddb: https://www.moddb.com/mods/fo2plus
+  etiquetas: [FlatOut 2, Mod, LAN + bots, Linux/Wine]
+  menu:
+    es: "FlatOut 2 - fo2plus"
+  titulo:
+    es: "FlatOut 2 - fo2plus"
+  descripcion:
+    es: "Mod para FlatOut 2 (GOG): pilotos IA en multijugador LAN, torneos, invierno y Navidad en 46 etapas, pantalla dividida, mando en los menús, conducción e IA revisadas y más distancia de dibujado."
+    en: "Mod for FlatOut 2 (GOG): AI drivers in LAN multiplayer, tournaments, winter and Christmas on 46 stages, split screen, gamepad in the menus, reworked handling and AI, and longer draw distance."
+    de: "Mod für FlatOut 2 (GOG): KI-Fahrer im LAN-Mehrspieler, Turniere, Winter und Weihnachten auf 46 Strecken, Splitscreen, Gamepad in den Menüs, überarbeitetes Fahrverhalten und KI sowie größere Sichtweite."
+    fr: "Mod pour FlatOut 2 (GOG) : pilotes IA en multijoueur LAN, tournois, hiver et Noël sur 46 circuits, écran partagé, manette dans les menus, conduite et IA retravaillées et distance d'affichage accrue."
+    it: "Mod per FlatOut 2 (GOG): piloti IA nel multigiocatore LAN, tornei, inverno e Natale su 46 piste, schermo condiviso, gamepad nei menu, guida e IA riviste e maggiore distanza visiva."
+
+- id: portroyale2
+  imagen: /capturas/portroyale2/PR2HD.jpg
+  url: /portroyale2/
+  descarga: https://github.com/JosueCA/PortRoyale2-HD/releases
+  codigo: https://github.com/JosueCA/PortRoyale2-HD
+  moddb: https://www.moddb.com/mods/port-royale-2-imperio-y-piratas-hd
+  etiquetas: [Port Royale 2, Mod, Full HD, Linux/Wine]
+  menu:
+    es: "Port Royale 2 FX Interactive"
+  titulo:
+    es: "Port Royale 2 FX Interactive - Mod HD"
+  descripcion:
+    es: "Mod para Port Royale 2: Imperio y Piratas (edición española de FX Interactive): resolución 1920×1080 con la interfaz recolocada para pantallas 16:9. Funciona en Windows y Linux/Wine."
+    en: "Mod for Port Royale 2: Imperio y Piratas (Spanish FX Interactive edition): 1920×1080 resolution with the interface rearranged for 16:9 screens. Runs on Windows and Linux/Wine."
+    de: "Mod für Port Royale 2: Imperio y Piratas (spanische Ausgabe von FX Interactive): Auflösung 1920×1080 mit an 16:9-Bildschirme angepasster Oberfläche. Läuft unter Windows und Linux/Wine."
+    fr: "Mod pour Port Royale 2 : Imperio y Piratas (édition espagnole de FX Interactive) : résolution 1920×1080 avec l'interface réorganisée pour les écrans 16:9. Fonctionne sous Windows et Linux/Wine."
+    it: "Mod per Port Royale 2: Imperio y Piratas (edizione spagnola di FX Interactive): risoluzione 1920×1080 con l'interfaccia risistemata per schermi 16:9. Funziona su Windows e Linux/Wine."
+
+- id: imperivm2
+  imagen: /capturas/imperivm2/I2HD.jpg
+  url: /imperivm2/
+  descarga: https://www.moddb.com/mods/imperivm-ii-la-conquista-de-hispania-full-hd
+  moddb: https://www.moddb.com/mods/imperivm-ii-la-conquista-de-hispania-full-hd
+  etiquetas: [Imperivm II, Mod, Full HD, Linux/Wine]
+  menu:
+    es: "Imperivm II Full HD"
+  titulo:
+    es: "Imperivm II - La Conquista de Hispania - Mod Full HD"
+  descripcion:
+    es: "Mod para Imperivm II: La Conquista de Hispania (versión española): resolución 1920×1080, interfaz en español o inglés y vídeos en ambos idiomas."
+    en: "Mod for Imperivm II: La Conquista de Hispania (Spanish version): 1920×1080 resolution, Spanish or English interface and videos in both languages."
+    de: "Mod für Imperivm II: La Conquista de Hispania (spanische Version): Auflösung 1920×1080, Oberfläche auf Spanisch oder Englisch und Videos in beiden Sprachen."
+    fr: "Mod pour Imperivm II : La Conquista de Hispania (version espagnole) : résolution 1920×1080, interface en espagnol ou en anglais et vidéos dans les deux langues."
+    it: "Mod per Imperivm II: La Conquista de Hispania (versione spagnola): risoluzione 1920×1080, interfaccia in spagnolo o in inglese e video in entrambe le lingue."

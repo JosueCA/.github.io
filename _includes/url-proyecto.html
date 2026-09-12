@@ -1,0 +1,7 @@
+{%- comment -%} Asigna `url` para el proyecto `p` en el idioma `L` (rutas internas llevan el prefijo de idioma). {%- endcomment -%}
+{%- assign primer = p.url | slice: 0 -%}
+{%- if primer == "/" -%}
+  {%- assign url = L.prefix | append: p.url | relative_url -%}
+{%- else -%}
+  {%- assign url = p.url -%}
+{%- endif -%}

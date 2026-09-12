@@ -1,10 +1,17 @@
-title: "Imperivm 1 - La Amenaza Teutón + Parche Full HD"
-description: "Imperivm 1 HD: mod «La Amenaza Teutón» y parche Full HD para Imperivm - La Guerra de las Galias. Nuevas resoluciones HD, IA mejorada, unidades, mapas, soporte multi idioma y soporte para Linux/Wine."
+title: "JosueCA"
+description: "Mods, parches y herramientas para juegos clásicos"
 url: "https://josueca.github.io"
-image: /capturas/AMENAZA_TEUTON.png
 lang: es
 theme: jekyll-theme-merlot
 
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+
+exclude:
+  - Releases/
+  - colors.txt
+  - notas.txt
+  - vendor/
+  - Gemfile
+  - Gemfile.lock

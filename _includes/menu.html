@@ -1,0 +1,17 @@
+{% comment %} Menú lateral con todos los proyectos (datos en _data/proyectos.yml). Usa `cur`, `L` y `ref` del layout. {% endcomment %}
+<aside class="menu">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <label for="menu-toggle" class="menu-boton">&#9776; {{ L.t.proyectos }}</label>
+  <nav class="menu-lista" aria-label="{{ L.t.proyectos }}">
+    <a href="{{ L.prefix | append: '/' | relative_url }}"{% if ref == "inicio" %} class="actual" aria-current="page"{% endif %}>{{ L.t.inicio }}</a>
+    <p class="menu-titulo">{{ L.t.proyectos }}</p>
+    <ul>
+      {% for p in site.data.proyectos %}
+        {% include url-proyecto.html %}
+        {% assign nombre = p.menu[cur] | default: p.menu.es | default: p.titulo[cur] | default: p.titulo.es %}
+        <li><a href="{{ url }}"{% if ref == p.id %} class="actual" aria-current="page"{% endif %}>{{ nombre }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <label for="menu-toggle" class="menu-fondo" aria-hidden="true"></label>
+</aside>

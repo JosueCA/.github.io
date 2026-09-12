@@ -1,15 +1,51 @@
+# prefix: ruta que se antepone a las páginas de cada idioma ("" para español)
 - code: es
   name: Español
-  url: /
+  prefix: ""
+  t:
+    inicio: "Inicio"
+    proyectos: "Proyectos"
+    ver: "Ver proyecto"
+    descargar: "Descargar"
+    codigo: "Ver en GitHub"
+    moddb: "Ver en ModDB"
 - code: en
   name: English
-  url: /en/
+  prefix: /en
+  t:
+    inicio: "Home"
+    proyectos: "Projects"
+    ver: "View project"
+    descargar: "Download"
+    codigo: "View on GitHub"
+    moddb: "View on ModDB"
 - code: de
   name: Deutsch
-  url: /de/
+  prefix: /de
+  t:
+    inicio: "Startseite"
+    proyectos: "Projekte"
+    ver: "Projekt ansehen"
+    descargar: "Herunterladen"
+    codigo: "Auf GitHub ansehen"
+    moddb: "Auf ModDB ansehen"
 - code: fr
   name: Français
-  url: /fr/
+  prefix: /fr
+  t:
+    inicio: "Accueil"
+    proyectos: "Projets"
+    ver: "Voir le projet"
+    descargar: "Télécharger"
+    codigo: "Voir sur GitHub"
+    moddb: "Voir sur ModDB"
 - code: it
   name: Italiano
-  url: /it/
+  prefix: /it
+  t:
+    inicio: "Home"
+    proyectos: "Progetti"
+    ver: "Vedi il progetto"
+    descargar: "Scarica"
+    codigo: "Vedi su GitHub"
+    moddb: "Vedi su ModDB"

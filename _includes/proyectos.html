@@ -1,0 +1,26 @@
+{% comment %} Tarjetas de proyectos (datos en _data/proyectos.yml) en el idioma de la página. {% endcomment %}
+{% assign cur = page.lang | default: site.lang | default: "es" %}
+{% assign L = site.data.langs | where: "code", cur | first %}
+<div class="proyectos" id="proyectos">
+  {% for p in site.data.proyectos %}
+    {% assign titulo = p.titulo[cur] | default: p.titulo.es %}
+    {% assign descripcion = p.descripcion[cur] | default: p.descripcion.es %}
+    {% include url-proyecto.html %}
+    <article class="proyecto">
+      <a class="proyecto-imagen" href="{{ url }}"><img src="{{ p.imagen | relative_url }}" alt="{{ titulo }}" loading="lazy"></a>
+      <div class="proyecto-cuerpo">
+        <h3><a href="{{ url }}">{{ titulo }}</a></h3>
+        {% if p.etiquetas %}
+          <ul class="etiquetas">{% for e in p.etiquetas %}<li>{{ e }}</li>{% endfor %}</ul>
+        {% endif %}
+        <p>{{ descripcion }}</p>
+        <p class="proyecto-enlaces">
+          <a class="boton" href="{{ url }}">{{ L.t.ver }}</a>
+          {% if p.descarga %}<a class="boton secundario" href="{{ p.descarga }}">{{ L.t.descargar }}</a>{% endif %}
+          {% if p.codigo %}<a class="boton secundario" href="{{ p.codigo }}">{{ L.t.codigo }}</a>{% endif %}
+          {% if p.moddb %}<a class="boton secundario" href="{{ p.moddb }}">{{ L.t.moddb }}</a>{% endif %}
+        </p>
+      </div>
+    </article>
+  {% endfor %}
+</div>

@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "es" }}">
+{%- assign cur = page.lang | default: site.lang | default: "es" -%}
+{%- assign L = site.data.langs | where: "code", cur | first -%}
+{%- assign ref = page.ref | default: "inicio" -%}
+{%- assign trads = site.pages | where: "ref", ref -%}
+<html lang="{{ cur }}">
   <head>
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -20,25 +24,39 @@
 
 {% seo %}
 
-    {% for l in site.data.langs %}
-    <link rel="alternate" hreflang="{{ l.code }}" href="{{ l.url | absolute_url }}">
+    {% for t in trads %}
+    <link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.url | absolute_url }}">
     {% endfor %}
-    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+    {% assign xdef = trads | where: "lang", "es" | first %}
+    {% if xdef %}<link rel="alternate" hreflang="x-default" href="{{ xdef.url | absolute_url }}">{% endif %}
+
+    {% if page.mover_anclas %}
+    <script>
+      // Enlaces antiguos tipo /#seccion apuntaban al mod, que antes estaba en la portada.
+      document.addEventListener('DOMContentLoaded', function () {
+        var h = location.hash;
+        if (h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1)))) {
+          location.replace({{ page.mover_anclas | relative_url | jsonify }} + h);
+        }
+      });
+    </script>
+    {% endif %}
 
 {% include head-custom.html %}
   </head>
 
   <body>
-    <a id="forkme_banner" href="{{ site.github.repository_url }}">View on GitHub</a>
+    <a id="forkme_banner" href="{{ page.repo | default: site.github.owner_url | default: "https://github.com/JosueCA" }}">View on GitHub</a>
     <div class="shell">
 
       <nav class="langbar" aria-label="Language">
-        {% assign cur = page.lang | default: site.lang | default: "es" %}
         {% for l in site.data.langs %}
           {% if l.code == cur %}
             <span class="actual" aria-current="true">{{ l.name }}</span>
           {% else %}
-            <a href="{{ l.url | relative_url }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.name }}</a>
+            {% assign t = trads | where: "lang", l.code | first %}
+            {% if t %}{% assign destino = t.url %}{% else %}{% assign destino = l.prefix | append: "/" %}{% endif %}
+            <a href="{{ destino | relative_url }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.name }}</a>
           {% endif %}
         {% endfor %}
       </nav>
@@ -64,9 +82,13 @@
 
       <!-- <span class="banner-fix"></span> -->
 
-      <section id="main_content">
-        {{ content }}
-      </section>
+      <div class="cuerpo{% unless page.menu == false %} con-menu{% endunless %}">
+        {% unless page.menu == false %}{% include menu.html %}{% endunless %}
+
+        <section id="main_content">
+          {{ content }}
+        </section>
+      </div>
 
       <footer>
         <span class="ribbon-outer">
@@ -76,7 +98,7 @@
             {% elsif site.github.is_user_page %}
               <p>Projects by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a> can be found on <a href="{{ site.github.repository_url }}">GitHub</a></p>
             {% else %}
-              <p>Imperivm 1 - La Amenaza Teuton</p>
+              <p>{{ site.title }}</p>
             {% endif %}
           </span>
           <span class="left-tail"></span>
