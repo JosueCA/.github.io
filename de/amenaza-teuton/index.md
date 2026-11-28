@@ -70,6 +70,15 @@ Dieser MOD ist nicht zu 100 % mit den Abenteuern kompatibel. Für das Originaler
    - [Sonstiges](#other)
 1. [Korrekturen am Winter-Biom](#sec8)
 1. [Spielerfarben](#sec9)
+1. [Spielmodus Majesty](#sec10)
+   - [Spielstart](#mj-start)
+   - [Ziel](#mj-goal)
+   - [Bauen](#mj-build)
+   - [Einnahmen](#mj-income)
+   - [Automatische Produktion](#mj-production)
+   - [Segen der Göttin](#mj-blessings)
+   - [Wellen](#mj-waves)
+   - [Spielbereich](#mj-area)
 
 ---
 
@@ -279,7 +288,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/gaxeman.png" class="icono" alt="Axtkämpfer" loading="lazy"><span>Axtkämpfer</span></span> | 280 | 16–24 | slash | 2 | 0 | 80 | — | Rundumschlag |
 | <span class="unidad"><img src="/capturas/iconos/gspearman.png" class="icono" alt="Speerkämpfer" loading="lazy"><span>Speerkämpfer</span></span> | 300 | 16–24, x1,5 gegen Reiterei | pierce | 6 | 6 | 80 | — | Verteidigungsfertigkeit, Angemessener Schaden |
 | <span class="unidad"><img src="/capturas/iconos/ghorseman.png" class="icono" alt="Reiter" loading="lazy"><span>Reiter</span></span> | 380 | 20–28 | slash | 0 | 0 | 140 | — | Atempause |
-| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Kriegerin" loading="lazy"><span>Kriegerin</span></span> | 340 | 18–36 | slash | 0 | 8 | 80 | — | Vampirschlag |
+| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Kriegerin" loading="lazy"><span>Kriegerin</span></span> | 320 | 18–36 | slash | 0 | 8 | 80 | — | Vampirschlag |
 | <span class="unidad"><img src="/capturas/iconos/gdruid.png" class="icono" alt="Druide" loading="lazy"><span>Druide</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/gvikinglord.png" class="icono" alt="Wikingerfürst" loading="lazy"><span>Wikingerfürst</span></span> | 3000 | 42–84 | slash | 6 | 6 | 80 | — | Freiheit, Atempause |
 | <span class="unidad"><img src="/capturas/iconos/ieliteguard.png" class="icono" alt="Elitewache" loading="lazy"><span>Elitewache</span></span> | 350 | 18–28 | slash | 6 | 6 | 80 | — | Verteidigungsfertigkeit, Angriffsfertigkeit |
@@ -301,7 +310,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Kriegselefant" loading="lazy"><span>Kriegselefant</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | Freiheit, Rundumschlag |
 
 ### Kriegselefant {#war-elephant}
-- Fernkampfeinheiten verursachen x1,25 Schaden gegen Kriegselefanten
+- Verursacht x1,5 Schaden gegen den Wikingerfürsten
 
 ---
 
@@ -479,5 +488,103 @@ Neugestaltung der Spielerfarben, um sie optisch maximal unterscheidbar zu machen
 | id11 | ![](/capturas/colores/id11_old.png) | `#C40DC6` | ![](/capturas/colores/id11.png) | `#FF44CC` |
 | id12 | ![](/capturas/colores/id12_old.png) | `#9F9A00` | ![](/capturas/colores/id12.png) | `#CC0055` |
 | id13 | ![](/capturas/colores/id13_old.png) | `#808080` | ![](/capturas/colores/id13.png) | `#111111` |
+
+## 11. Spielmodus Majesty {#sec10}
+
+Ein Überlebensmodus nach dem Vorbild von *Majesty* und *Roguelikes*. Ihr beginnt nur mit einem Townhall in der Kartenmitte und baut Eure Stadt Gebäude für Gebäude auf, in beliebiger Reihenfolge, während jeden Tag eine feindliche Welle anrückt. Nach jeder überstandenen Welle bietet Euch die Göttin Geschenke an.
+
+### Spielstart {#mj-start}
+„Strategie“ → „Einstellungen“ → „Vordefinierte Karte“ → **Majesty J1**. Der Modus wird allein gespielt.
+
+Es gibt auch eine Netzwerkversion für 2 Spieler, **Majesty J2**: Jeder Spieler hat seinen eigenen Townhall, seine Göttin und seine Einheiten, und beide verteidigen sich gegen dieselben Wellen.
+
+### Ziel {#mj-goal}
+- **Sieg:** 52 Wochen durchhalten und den Anführer der letzten Woche samt seiner ganzen Welle besiegen.
+- **Niederlage:** Der Feind erobert Euren Townhall oder Euer Held stirbt.
+
+Ihr beginnt mit 1500 Gold, 100 Nahrung und Eurem Helden im Townhall: Caesar bei den Römern, Larax bei den Galliern. Der Held kann keine Truppen führen, erhält aber Gegenstände und Segen von der Göttin.
+
+### Bauen {#mj-build}
+Wählt den Townhall aus und drückt **Bauen** (Taste `E`). Der Architekt bietet die freigeschalteten Gebäude an, die Ihr bezahlen könnt und deren Höchstzahl noch nicht erreicht ist. Nach der Wahl folgt das Gebäude der Maus: **weiß**, wenn es passt, **rot**, wenn nicht. Klickt auf den Boden, um es zu platzieren; Rechtsklick oder `Esc` brechen ab.
+
+Gebaut werden kann nur im **Baugebiet**, dem durch einen Steinring markierten Kreis um den Townhall.
+
+| Gebäude | Gold | Bauzeit | Höchstzahl | Verfügbar |
+|---|---|---|---|---|
+| Haus | 150 | 30 s | 3 | von Anfang an |
+| Feld | 200 | 15 s | 10 | von Anfang an |
+| Kaserne | 1000 | 45 s | 2 | von Anfang an |
+| Turm | 600 | 30 s | 10 | von Anfang an |
+| Schmiede | 500 | 60 s | 1 | von Anfang an |
+| Taverne | 500 | 40 s | 1 | Segen der Göttin |
+| Tempel | 800 | 60 s | 1 | Segen der Göttin |
+| Arena | 800 | 60 s | 1 | Segen der Göttin |
+
+- Errichtete Gebäude **können weder zerstört noch verloren werden**: Was Ihr baut, bleibt das ganze Spiel über bestehen.
+- Sie haben nicht die üblichen Befehle (ausbilden, verbessern, reparieren). Truppen kommen von selbst (siehe *Automatische Produktion*). Ausnahmen: Türme können repariert werden, und Schmiede, Taverne und Arena haben eigene Verbesserungen.
+- Türme verursachen in diesem Modus dreimal so viel Schaden wie normale Türme.
+
+### Einnahmen {#mj-income}
+Jede Minute erhaltet Ihr:
+- **Haus:** 30 Gold.
+- **Feld:** 10 Nahrung.
+- **Taverne:** 40 Gold.
+
+### Automatische Produktion {#mj-production}
+Solange Ihr eine Kaserne (oder einen Tempel) besitzt, erscheint jeder Einheitentyp in regelmäßigen Abständen von selbst, bis seine Obergrenze erreicht ist. Die Einheiten verlassen das Gebäude und gehen in den Townhall.
+
+| Römer | Gallier | Obergrenze | Alle | Benötigt |
+|---|---|---|---|---|
+| Hastatus | Schwertkämpfer | 3 | 15 s | — |
+| Bogenschütze | Bogenschütze | 3 | 15 s | Römer: Verbesserung der Schmiede |
+| Gladiator | Axtkämpfer | 2 | 20 s | Verbesserung der Schmiede |
+| Speerkämpfer | Speerkämpfer | 1 | 30 s | Verbesserung der Schmiede |
+| Späher | Reiter | 1 | 45 s | Verbesserung der Schmiede |
+| Prätorianer | Kriegerin | 1 | 60 s | Verbesserung der Schmiede |
+| Priester | Druide | 1 | 60 s | Tempel |
+
+**Schmiede:** Jede Einheit, die eine braucht, hat ihre eigene Verbesserung, dieselbe wie im normalen Spiel. Sie kostet 500 Gold und 30 s (römischer Bogenschütze, Gladiator, Axtkämpfer), 1000 Gold und 60 s (Speerkämpfer, Späher, Reiter) oder 1200 Gold und 60 s (Prätorianer, Kriegerin). Die Verbesserung bleibt dauerhaft.
+
+**Taverne:** Jede Verbesserungsstufe erhöht die Obergrenze eines Einheitentyps um 1, bis zu 3 Stufen pro Einheit.
+
+| Verbesserung | Gold | Dauer |
+|---|---|---|
+| Hastati / Schwertkämpfer | 300 | 60 s |
+| Bogenschützen, Gladiatoren / Axtkämpfer | 400 | 60 s |
+| Speerkämpfer, Späher / Reiter | 800 | 90 s |
+| Prätorianer / Kriegerinnen | 1000 | 120 s |
+| Priester / Druiden | 1000 | 50 s |
+
+**Arena:** Das Training kostet 500 Gold und 100 Nahrung, dauert 60 s und hebt **alle Eure Militäreinheiten um 1 Stufe**, den Helden eingeschlossen, bis Stufe 20. Es kann beliebig oft wiederholt werden, jeweils eines nach dem anderen.
+
+### Segen der Göttin {#mj-blessings}
+Nach jeder überstandenen Welle bietet Euch die Göttin **3 zufällige Geschenke** an, von denen Ihr eines wählt:
+- Gold (200) oder Nahrung (100).
+- Truppen: Infanterie, Bogenschützen und ab Woche 2 Elite-Einheiten der Kaserne; Priester oder Druiden aus dem Tempel; Wachen aus der Arena. Sie werden nur angeboten, wenn Ihr das Gebäude besitzt, aus dem sie kommen.
+- Heilung.
+- 2 Stufen für Eure Krieger.
+- +20 Bevölkerung.
+- 10 % Rabatt auf Bauten (einmalig).
+- Die nächste Welle um einen Tag verzögern.
+- Taverne, Tempel oder Arena freischalten.
+- **Schatz des Helden:** ein Gegenstand für Euren Helden (bis zu 8).
+- **Heldenboni**, jeder nur einmal: „Gesegnete Klinge“ (+10 Angriff), „Göttlicher Schild“ (+10 Verteidigung) und „Kraft der Götter“ (+200 maximale Gesundheit). Sie gehen bei einem Kartenwechsel verloren.
+
+### Wellen {#mj-waves}
+Jeden Tag (1 Minute) kommt eine Welle von einem der Eintrittspunkte der Karte und marschiert auf Euren Townhall. Die erste kommt nach 30 s. Der Kalender zählt Tage, Wochen und Monate („Monat 1, Woche 2, Tag 3“).
+
+**Jede Woche greift ein anderes Volk an**, zufällig gewählt und nie zwei Wochen hintereinander dasselbe. Die Wellen wachsen jeden Tag und bekommen mit den Wochen neue Truppen. Am **Tag 7** (2 Minuten lang) kommt sein Anführer mit Eskorte:
+
+| Volk | Truppen | Anführer (Tag 7) |
+|---|---|---|
+| Teutonen | Teutonische Schwertkämpfer und Bogenschützen, teutonische Reiter und Wölfe | Teutonische Wölfe (3, +1 alle 2 Wochen) |
+| Römer | Hastatus, Bogenschütze, Gladiator, Speerkämpfer, Späher, Prätorianer | Kriegselefant (+1 jede Woche) |
+| Gallier | Schwertkämpfer, Bogenschütze, Axtkämpfer, Speerkämpfer, Reiter, Kriegerin | Wikingerfürst (+1 alle 2 Wochen) |
+| Iberer | Milizsoldat, Bogenschütze, Verteidiger, Schleuderer, Kavallerie | Bergsteiger (4, +1 alle 2 Wochen) |
+
+Die Angreifer haben in der ersten Woche Stufe 1 und gewinnen 3 Stufen pro vollendeter Woche. Anführer haben zusätzliche Stufen.
+
+### Spielbereich {#mj-area}
+Wie auf der Karte *Defenders* **sterben Eure Einheiten, wenn sie den Steinring verlassen**.
 
 ## Und viele weitere undokumentierte Änderungen... {#more}

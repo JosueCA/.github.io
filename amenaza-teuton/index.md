@@ -69,6 +69,15 @@ Este MOD no es 100% compatible con las aventuras. Para disfrutar de la experienc
    - [Otros](#otros)
 1. [Correcciones al bioma de invierno](#9-correcciones-al-bioma-de-invierno)
 1. [Colores de Jugadores](#10-colores-de-jugadores)
+1. [Modo de juego Majesty](#11-modo-de-juego-majesty)
+   - [Cómo empezar](#cómo-empezar)
+   - [Objetivo](#objetivo)
+   - [Construir](#construir)
+   - [Rentas](#rentas)
+   - [Producción automática](#producción-automática)
+   - [Bendiciones de la diosa](#bendiciones-de-la-diosa)
+   - [Oleadas](#oleadas)
+   - [Área de juego](#área-de-juego)
 
 ---
 
@@ -278,7 +287,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/gaxeman.png" class="icono" alt="Guerrero con hacha" loading="lazy"><span>Guerrero con hacha</span></span> | 280 | 16–24 | slash | 2 | 0 | 80 | — | daño conjunto |
 | <span class="unidad"><img src="/capturas/iconos/gspearman.png" class="icono" alt="Lancero" loading="lazy"><span>Lancero</span></span> | 300 | 16–24, x1.5 vs Caballería | pierce | 6 | 6 | 80 | — | posición defensiva, daño expansivo |
 | <span class="unidad"><img src="/capturas/iconos/ghorseman.png" class="icono" alt="Jinete" loading="lazy"><span>Jinete</span></span> | 380 | 20–28 | slash | 0 | 0 | 140 | — | carga |
-| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Mujer guerrera" loading="lazy"><span>Mujer guerrera</span></span> | 340 | 18–36 | slash | 0 | 8 | 80 | — | golpe del vampiro |
+| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Mujer guerrera" loading="lazy"><span>Mujer guerrera</span></span> | 320 | 18–36 | slash | 0 | 8 | 80 | — | golpe del vampiro |
 | <span class="unidad"><img src="/capturas/iconos/gdruid.png" class="icono" alt="Druida" loading="lazy"><span>Druida</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/gvikinglord.png" class="icono" alt="Jefe Normando" loading="lazy"><span>Jefe Normando</span></span> | 3000 | 42–84 | slash | 6 | 6 | 80 | — | libertad, carga |
 | <span class="unidad"><img src="/capturas/iconos/ieliteguard.png" class="icono" alt="Guardia de élite" loading="lazy"><span>Guardia de élite</span></span> | 350 | 18–28 | slash | 6 | 6 | 80 | — | posición defensiva, ataque continuo |
@@ -297,10 +306,10 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/rpraetorian.png" class="icono" alt="Pretoriano" loading="lazy"><span>Pretoriano</span></span> | 475 | 27–47 | pierce | 7 | 7 | 80 | — | ataque continuo, golpe letal |
 | <span class="unidad"><img src="/capturas/iconos/rpriest.png" class="icono" alt="Sacerdote" loading="lazy"><span>Sacerdote</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/rliberatus.png" class="icono" alt="Liberati" loading="lazy"><span>Liberati</span></span> | 300 | 30–30 | slash | 0 | 0 | 120 | — | berserker |
-| <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante de guerra" loading="lazy"><span>Elefante de guerra</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | libertad, daño conjunto |
+| <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante de guerra" loading="lazy"><span>Elefante de guerra</span></span> | 2000 | 30–50 | slash | 20 | 20 | 60 | — | libertad, daño conjunto |
 
 ### Elefante de guerra
-- Las unidades a distancia infligen x1.25 contra Elefantes de guerra
+- Inflige x1.5 de daño contra Jefe Normando
 
 ---
 
@@ -481,5 +490,103 @@ Rediseño de los colores de los jugadores para maximizar la distinción visual e
 | id12  | ![](/capturas/colores/id12_old.png) | `#9F9A00` | ![](/capturas/colores/id12.png) | `#CC0055` |
 | id13  | ![](/capturas/colores/id13_old.png) | `#808080` | ![](/capturas/colores/id13.png) | `#111111` |
 
+
+## 11. Modo de juego Majesty
+
+Un modo de supervivencia inspirado en *Majesty* y en los *roguelike*. Empiezas solo con un Townhall en el centro del mapa y levantas tu ciudad edificio a edificio, en el orden que quieras, mientras cada día llega una oleada enemiga. Tras cada oleada superada, la diosa te ofrece regalos para seguir adelante.
+
+### Cómo empezar
+«Estrategia» → «Configuración» → «Mapa predefinido» → **Majesty J1**. Se juega en solitario.
+
+Hay una versión para 2 jugadores en red, **Majesty J2**: cada jugador tiene su Townhall, su diosa y sus unidades, y los dos se defienden de las mismas oleadas.
+
+### Objetivo
+- **Victoria:** resistir 52 semanas y vencer al jefe de la última semana con toda su oleada.
+- **Derrota:** el enemigo toma tu Townhall o muere tu héroe.
+
+Empiezas con 1500 de oro, 100 de comida y tu héroe dentro del Townhall: César con romanos y Larax con galos. El héroe no puede llevar tropas, pero recibe objetos y bendiciones de la diosa.
+
+### Construir
+Selecciona el Townhall y pulsa **Construir** (tecla `E`). El arquitecto te ofrece los edificios que tienes desbloqueados, que puedes pagar y que no han llegado a su máximo. Al elegir uno, el edificio sigue al ratón: **blanco** si cabe, **rojo** si no. Haz click en el suelo para colocarlo; click derecho o `Esc` cancelan.
+
+Solo se puede construir dentro del **área de construcción**, el círculo marcado con un anillo de piedras alrededor del Townhall.
+
+| Edificio | Oro | Obra | Máximo | Disponible |
+|---|---|---|---|---|
+| Casa | 150 | 30 s | 3 | desde el inicio |
+| Campo | 200 | 15 s | 10 | desde el inicio |
+| Cuartel | 1000 | 45 s | 2 | desde el inicio |
+| Torre | 600 | 30 s | 10 | desde el inicio |
+| Herrería | 500 | 60 s | 1 | desde el inicio |
+| Taberna | 500 | 40 s | 1 | bendición de la diosa |
+| Templo | 800 | 60 s | 1 | bendición de la diosa |
+| Arena | 800 | 60 s | 1 | bendición de la diosa |
+
+- Los edificios construidos **no se pueden destruir ni perder**: lo que construyes dura toda la partida.
+- No tienen las órdenes habituales (entrenar, mejorar, reparar). Las tropas llegan solas (ver *Producción automática*). Excepciones: la torre se puede reparar, y la herrería, la taberna y la arena tienen sus propias mejoras.
+- Las torres de este modo hacen el triple de daño que las normales.
+
+### Rentas
+Cada minuto cobras:
+- **Casa:** 30 de oro.
+- **Campo:** 10 de comida.
+- **Taberna:** 40 de oro.
+
+### Producción automática
+Mientras tengas un cuartel (o un templo), cada tipo de unidad aparece sola cada cierto tiempo hasta llegar a su tope. Las unidades salen del edificio y entran en el Townhall.
+
+| Romano | Galo | Tope | Cada | Requiere |
+|---|---|---|---|---|
+| Legionario | Guerrero | 3 | 15 s | — |
+| Arquero | Arquero | 3 | 15 s | romano: mejora de la herrería |
+| Gladiador | Guerrero con hacha | 2 | 20 s | mejora de la herrería |
+| Princep | Lancero | 1 | 30 s | mejora de la herrería |
+| Equite | Jinete | 1 | 45 s | mejora de la herrería |
+| Pretoriano | Mujer guerrera | 1 | 60 s | mejora de la herrería |
+| Sacerdote | Druida | 1 | 60 s | templo |
+
+**Herrería:** cada unidad que lo requiere tiene su mejora, la misma del juego normal. Cuesta 500 de oro y 30 s (arquero romano, gladiador, guerrero con hacha), 1000 de oro y 60 s (princep, lancero, equite, jinete) o 1200 de oro y 60 s (pretoriano, mujer guerrera). La mejora es para siempre.
+
+**Taberna:** cada nivel de mejora sube en 1 el tope de un tipo de unidad, hasta 3 niveles por unidad.
+
+| Mejora | Oro | Tiempo |
+|---|---|---|
+| Legionarios / guerreros | 300 | 60 s |
+| Arqueros, gladiadores / guerreros con hacha | 400 | 60 s |
+| Princeps / lanceros, equites / jinetes | 800 | 90 s |
+| Pretorianos / mujeres guerreras | 1000 | 120 s |
+| Sacerdotes / druidas | 1000 | 50 s |
+
+**Arena:** el entrenamiento cuesta 500 de oro y 100 de comida, tarda 60 s y sube **1 nivel a todas tus unidades militares**, héroe incluido, hasta el nivel 20. Se puede repetir sin límite, de uno en uno.
+
+### Bendiciones de la diosa
+Tras superar cada oleada, la diosa te ofrece **3 regalos al azar** y eliges uno:
+- Oro (200) o comida (100).
+- Tropas: infantería, arqueros y, desde la semana 2, unidades de élite del cuartel; sacerdotes o druidas del templo; guardias de la arena. Solo se ofrecen si tienes el edificio del que salen.
+- Curación.
+- 2 niveles para tus guerreros.
+- +20 de población.
+- 10 % de descuento en las obras (una sola vez).
+- Retrasar un día la siguiente oleada.
+- Desbloquear la taberna, el templo o la arena.
+- **Tesoro del héroe:** un objeto para tu héroe (hasta 8).
+- **Bonus del héroe**, cada uno una sola vez: «Hoja bendita» (+10 de ataque), «Escudo divino» (+10 de defensa) y «Vigor de los dioses» (+200 de vida máxima). Se pierden si cambias de mapa.
+
+### Oleadas
+Cada día (1 minuto) llega una oleada desde uno de los puntos de entrada del mapa y marcha contra tu Townhall. La primera llega a los 30 s. El calendario avanza por días, semanas y meses («Mes 1, semana 2, día 3»).
+
+**Cada semana ataca una raza distinta**, elegida al azar y nunca la misma dos semanas seguidas. Las oleadas crecen cada día y suman tropas nuevas con las semanas. El **día 7** (de 2 minutos) llega su jefe con escolta:
+
+| Raza | Tropas | Jefe (día 7) |
+|---|---|---|
+| Teutones | Guerreros y arqueros teutones, jinetes teutones y lobos | Lobos teutones (3, +1 cada 2 semanas) |
+| Romanos | Legionario, Arquero, Gladiador, Princep, Equite, Pretoriano | Elefante de guerra (+1 cada semana) |
+| Galos | Guerrero, Arquero, Guerrero con hacha, Lancero, Jinete, Mujer guerrera | Jefe Normando (+1 cada 2 semanas) |
+| Íberos | Miliciano, Arquero, Defensor, Hondero, Caballería | Montañeses (4, +1 cada 2 semanas) |
+
+Los atacantes tienen nivel 1 la primera semana y suben 3 niveles por cada semana completa. Los jefes tienen niveles extra.
+
+### Área de juego
+Como en el mapa *Defensores*, **tus unidades mueren si salen del anillo de piedras**.
 
 ## Y muchos más cambios sin documentar...

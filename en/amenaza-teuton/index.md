@@ -70,6 +70,15 @@ This MOD is not 100% compatible with the adventures. To enjoy the original exper
    - [Other](#other)
 1. [Winter biome fixes](#sec8)
 1. [Player colours](#sec9)
+1. [Majesty game mode](#sec10)
+   - [How to start](#mj-start)
+   - [Goal](#mj-goal)
+   - [Building](#mj-build)
+   - [Income](#mj-income)
+   - [Automatic production](#mj-production)
+   - [Blessings of the goddess](#mj-blessings)
+   - [Waves](#mj-waves)
+   - [Playable area](#mj-area)
 
 ---
 
@@ -279,7 +288,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/gaxeman.png" class="icono" alt="Axeman" loading="lazy"><span>Axeman</span></span> | 280 | 16–24 | slash | 2 | 0 | 80 | — | trample damage |
 | <span class="unidad"><img src="/capturas/iconos/gspearman.png" class="icono" alt="Spearman" loading="lazy"><span>Spearman</span></span> | 300 | 16–24, x1.5 vs Cavalry | pierce | 6 | 6 | 80 | — | defensive stand, spread damage |
 | <span class="unidad"><img src="/capturas/iconos/ghorseman.png" class="icono" alt="Horseman" loading="lazy"><span>Horseman</span></span> | 380 | 20–28 | slash | 0 | 0 | 140 | — | charge |
-| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Woman Warrior" loading="lazy"><span>Woman Warrior</span></span> | 340 | 18–36 | slash | 0 | 8 | 80 | — | vampire blow |
+| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Woman Warrior" loading="lazy"><span>Woman Warrior</span></span> | 320 | 18–36 | slash | 0 | 8 | 80 | — | vampire blow |
 | <span class="unidad"><img src="/capturas/iconos/gdruid.png" class="icono" alt="Druid" loading="lazy"><span>Druid</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/gvikinglord.png" class="icono" alt="Viking Lord" loading="lazy"><span>Viking Lord</span></span> | 3000 | 42–84 | slash | 6 | 6 | 80 | — | freedom, charge |
 | <span class="unidad"><img src="/capturas/iconos/ieliteguard.png" class="icono" alt="Elite Guard" loading="lazy"><span>Elite Guard</span></span> | 350 | 18–28 | slash | 6 | 6 | 80 | — | defensive stand, attack skill |
@@ -301,7 +310,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="War Elephant" loading="lazy"><span>War Elephant</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | freedom, trample damage |
 
 ### War Elephant {#war-elephant}
-- Ranged units deal x1.25 against War Elephants
+- Deals x1.5 damage against Viking Lord
 
 ---
 
@@ -479,5 +488,103 @@ Redesigned player colours to maximise the visual distinction between them and av
 | id11 | ![](/capturas/colores/id11_old.png) | `#C40DC6` | ![](/capturas/colores/id11.png) | `#FF44CC` |
 | id12 | ![](/capturas/colores/id12_old.png) | `#9F9A00` | ![](/capturas/colores/id12.png) | `#CC0055` |
 | id13 | ![](/capturas/colores/id13_old.png) | `#808080` | ![](/capturas/colores/id13.png) | `#111111` |
+
+## 11. Majesty game mode {#sec10}
+
+A survival mode inspired by *Majesty* and *roguelike* games. You start with nothing but a Townhall in the middle of the map and grow your town one building at a time, in any order you like, while an enemy wave arrives every day. After each wave you survive, the goddess offers you gifts to keep going.
+
+### How to start {#mj-start}
+"Strategy" → "Settings" → "Predefined map" → **Majesty J1**. It is a single-player mode.
+
+There is also a 2-player network version, **Majesty J2**: each player has their own Townhall, goddess and units, and both defend against the same waves.
+
+### Goal {#mj-goal}
+- **Victory:** hold out for 52 weeks and defeat the boss of the last week along with its whole wave.
+- **Defeat:** the enemy takes your Townhall, or your hero dies.
+
+You start with 1500 gold, 100 food and your hero inside the Townhall: Caesar for the Romans, Larax for the Gauls. The hero cannot lead troops, but receives items and blessings from the goddess.
+
+### Building {#mj-build}
+Select the Townhall and press **Build** (`E` key). The architect offers the buildings you have unlocked, can afford and have not built to their limit. Once you pick one, the building follows the mouse: **white** if it fits, **red** if it does not. Click on the ground to place it; right click or `Esc` cancel.
+
+You can only build inside the **building area**, the circle marked by a ring of stones around the Townhall.
+
+| Building | Gold | Build time | Limit | Available |
+|---|---|---|---|---|
+| House | 150 | 30 s | 3 | from the start |
+| Field | 200 | 15 s | 10 | from the start |
+| Barracks | 1000 | 45 s | 2 | from the start |
+| Tower | 600 | 30 s | 10 | from the start |
+| Blacksmith | 500 | 60 s | 1 | from the start |
+| Tavern | 500 | 40 s | 1 | goddess blessing |
+| Temple | 800 | 60 s | 1 | goddess blessing |
+| Arena | 800 | 60 s | 1 | goddess blessing |
+
+- Buildings you construct **cannot be destroyed or lost**: whatever you build lasts the whole game.
+- They do not have the usual commands (train, upgrade, repair). Troops arrive on their own (see *Automatic production*). Exceptions: towers can be repaired, and the blacksmith, tavern and arena have their own upgrades.
+- Towers in this mode deal three times the damage of normal towers.
+
+### Income {#mj-income}
+Every minute you collect:
+- **House:** 30 gold.
+- **Field:** 10 food.
+- **Tavern:** 40 gold.
+
+### Automatic production {#mj-production}
+While you own a barracks (or a temple), each unit type appears on its own every so often until it reaches its cap. Units come out of the building and enter the Townhall.
+
+| Roman | Gaul | Cap | Every | Requires |
+|---|---|---|---|---|
+| Hastatus | Swordsman | 3 | 15 s | — |
+| Archer | Archer | 3 | 15 s | Roman: blacksmith upgrade |
+| Gladiator | Axeman | 2 | 20 s | blacksmith upgrade |
+| Principle | Spearman | 1 | 30 s | blacksmith upgrade |
+| Scout | Horseman | 1 | 45 s | blacksmith upgrade |
+| Praetorian | Woman Warrior | 1 | 60 s | blacksmith upgrade |
+| Priest | Druid | 1 | 60 s | temple |
+
+**Blacksmith:** each unit that needs it has its own upgrade, the same one as in the normal game. It costs 500 gold and 30 s (Roman archer, gladiator, axeman), 1000 gold and 60 s (principle, spearman, scout, horseman) or 1200 gold and 60 s (praetorian, woman warrior). The upgrade is permanent.
+
+**Tavern:** each upgrade level raises the cap of one unit type by 1, up to 3 levels per unit.
+
+| Upgrade | Gold | Time |
+|---|---|---|
+| Hastati / swordsmen | 300 | 60 s |
+| Archers, gladiators / axemen | 400 | 60 s |
+| Principles / spearmen, scouts / horsemen | 800 | 90 s |
+| Praetorians / woman warriors | 1000 | 120 s |
+| Priests / druids | 1000 | 50 s |
+
+**Arena:** training costs 500 gold and 100 food, takes 60 s and raises **all your military units by 1 level**, hero included, up to level 20. It can be repeated without limit, one at a time.
+
+### Blessings of the goddess {#mj-blessings}
+After each wave you survive, the goddess offers **3 random gifts** and you choose one:
+- Gold (200) or food (100).
+- Troops: infantry, archers and, from week 2, elite barracks units; priests or druids from the temple; guards from the arena. They are only offered if you own the building they come from.
+- Healing.
+- 2 levels for your warriors.
+- +20 population.
+- 10 % discount on construction (once).
+- Delay the next wave by one day.
+- Unlock the tavern, temple or arena.
+- **Hero's treasure:** an item for your hero (up to 8).
+- **Hero bonuses**, each one only once: "Blessed blade" (+10 attack), "Divine shield" (+10 defence) and "Vigor of the gods" (+200 maximum health). They are lost if you change map.
+
+### Waves {#mj-waves}
+Every day (1 minute) a wave arrives from one of the map's entry points and marches on your Townhall. The first one arrives after 30 s. The calendar advances in days, weeks and months ("Month 1, week 2, day 3").
+
+**Each week a different race attacks**, chosen at random and never the same two weeks in a row. Waves grow every day and add new troops as the weeks go by. On **day 7** (2 minutes long) its boss arrives with an escort:
+
+| Race | Troops | Boss (day 7) |
+|---|---|---|
+| Teutons | Teuton swordsmen and archers, Teuton raiders and wolves | Teuton wolves (3, +1 every 2 weeks) |
+| Romans | Hastatus, Archer, Gladiator, Principle, Scout, Praetorian | War Elephant (+1 every week) |
+| Gauls | Swordsman, Archer, Axeman, Spearman, Horseman, Woman Warrior | Viking Lord (+1 every 2 weeks) |
+| Iberians | Militiaman, Archer, Defender, Slinger, Cavalry | Mountaineers (4, +1 every 2 weeks) |
+
+Attackers are level 1 during the first week and gain 3 levels for each full week. Bosses get extra levels.
+
+### Playable area {#mj-area}
+As in the *Defenders* map, **your units die if they leave the ring of stones**.
 
 ## And many more undocumented changes... {#more}

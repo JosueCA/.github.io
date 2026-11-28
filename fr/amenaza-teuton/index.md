@@ -70,6 +70,15 @@ Ce MOD n'est pas compatible à 100 % avec les aventures. Pour profiter de l'exp�
    - [Divers](#other)
 1. [Corrections du biome d'hiver](#sec8)
 1. [Couleurs des joueurs](#sec9)
+1. [Mode de jeu Majesty](#sec10)
+   - [Pour commencer](#mj-start)
+   - [Objectif](#mj-goal)
+   - [Construire](#mj-build)
+   - [Revenus](#mj-income)
+   - [Production automatique](#mj-production)
+   - [Bénédictions de la déesse](#mj-blessings)
+   - [Vagues](#mj-waves)
+   - [Zone de jeu](#mj-area)
 
 ---
 
@@ -279,7 +288,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/gaxeman.png" class="icono" alt="Porteur de hache" loading="lazy"><span>Porteur de hache</span></span> | 280 | 16–24 | slash | 2 | 0 | 80 | — | dégâts d'écrasement |
 | <span class="unidad"><img src="/capturas/iconos/gspearman.png" class="icono" alt="Lancier" loading="lazy"><span>Lancier</span></span> | 300 | 16–24, x1,5 contre Cavalerie | pierce | 6 | 6 | 80 | — | posture défensive, dégâts étendus |
 | <span class="unidad"><img src="/capturas/iconos/ghorseman.png" class="icono" alt="Cavalier" loading="lazy"><span>Cavalier</span></span> | 380 | 20–28 | slash | 0 | 0 | 140 | — | charge |
-| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Guerrière" loading="lazy"><span>Guerrière</span></span> | 340 | 18–36 | slash | 0 | 8 | 80 | — | coup vampirique |
+| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Guerrière" loading="lazy"><span>Guerrière</span></span> | 320 | 18–36 | slash | 0 | 8 | 80 | — | coup vampirique |
 | <span class="unidad"><img src="/capturas/iconos/gdruid.png" class="icono" alt="Druide" loading="lazy"><span>Druide</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/gvikinglord.png" class="icono" alt="Seigneur viking" loading="lazy"><span>Seigneur viking</span></span> | 3000 | 42–84 | slash | 6 | 6 | 80 | — | liberté, charge |
 | <span class="unidad"><img src="/capturas/iconos/ieliteguard.png" class="icono" alt="Garde d'élite" loading="lazy"><span>Garde d'élite</span></span> | 350 | 18–28 | slash | 6 | 6 | 80 | — | posture défensive, compétence en attaque |
@@ -301,7 +310,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Éléphant de guerre" loading="lazy"><span>Éléphant de guerre</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | liberté, dégâts d'écrasement |
 
 ### Éléphant de guerre {#war-elephant}
-- Les unités à distance infligent x1,25 contre les Éléphants de guerre
+- Inflige x1,5 de dégâts contre le Seigneur viking
 
 ---
 
@@ -479,5 +488,103 @@ Refonte des couleurs des joueurs afin de maximiser la distinction visuelle entre
 | id11 | ![](/capturas/colores/id11_old.png) | `#C40DC6` | ![](/capturas/colores/id11.png) | `#FF44CC` |
 | id12 | ![](/capturas/colores/id12_old.png) | `#9F9A00` | ![](/capturas/colores/id12.png) | `#CC0055` |
 | id13 | ![](/capturas/colores/id13_old.png) | `#808080` | ![](/capturas/colores/id13.png) | `#111111` |
+
+## 11. Mode de jeu Majesty {#sec10}
+
+Un mode de survie inspiré de *Majesty* et des *roguelike*. Vous commencez avec un simple Townhall au centre de la carte et bâtissez votre ville bâtiment par bâtiment, dans l'ordre de votre choix, pendant qu'une vague ennemie arrive chaque jour. Après chaque vague repoussée, la déesse vous offre des cadeaux pour continuer.
+
+### Pour commencer {#mj-start}
+« Stratégie » → « Configuration » → « Carte prédéfinie » → **Majesty J1**. Le mode se joue en solo.
+
+Il existe aussi une version réseau à 2 joueurs, **Majesty J2** : chaque joueur a son Townhall, sa déesse et ses unités, et tous deux se défendent contre les mêmes vagues.
+
+### Objectif {#mj-goal}
+- **Victoire :** tenir 52 semaines et vaincre le chef de la dernière semaine avec toute sa vague.
+- **Défaite :** l'ennemi prend votre Townhall ou votre héros meurt.
+
+Vous commencez avec 1500 d'or, 100 de nourriture et votre héros dans le Townhall : César avec les Romains, Larax avec les Gaulois. Le héros ne peut pas mener de troupes, mais reçoit des objets et des bénédictions de la déesse.
+
+### Construire {#mj-build}
+Sélectionnez le Townhall et appuyez sur **Construire** (touche `E`). L'architecte propose les bâtiments débloqués que vous pouvez payer et qui n'ont pas atteint leur limite. Une fois choisi, le bâtiment suit la souris : **blanc** s'il tient, **rouge** sinon. Cliquez sur le sol pour le placer ; clic droit ou `Échap` pour annuler.
+
+On ne peut construire que dans la **zone de construction**, le cercle marqué par un anneau de pierres autour du Townhall.
+
+| Bâtiment | Or | Chantier | Limite | Disponible |
+|---|---|---|---|---|
+| Maison | 150 | 30 s | 3 | dès le début |
+| Champ | 200 | 15 s | 10 | dès le début |
+| Caserne | 1000 | 45 s | 2 | dès le début |
+| Tour | 600 | 30 s | 10 | dès le début |
+| Forge | 500 | 60 s | 1 | dès le début |
+| Taverne | 500 | 40 s | 1 | bénédiction de la déesse |
+| Temple | 800 | 60 s | 1 | bénédiction de la déesse |
+| Arène | 800 | 60 s | 1 | bénédiction de la déesse |
+
+- Les bâtiments construits **ne peuvent être ni détruits ni perdus** : ce que vous construisez dure toute la partie.
+- Ils n'ont pas les ordres habituels (entraîner, améliorer, réparer). Les troupes arrivent seules (voir *Production automatique*). Exceptions : la tour peut être réparée, et la forge, la taverne et l'arène ont leurs propres améliorations.
+- Les tours de ce mode infligent trois fois plus de dégâts que les tours normales.
+
+### Revenus {#mj-income}
+Chaque minute, vous recevez :
+- **Maison :** 30 d'or.
+- **Champ :** 10 de nourriture.
+- **Taverne :** 40 d'or.
+
+### Production automatique {#mj-production}
+Tant que vous possédez une caserne (ou un temple), chaque type d'unité apparaît seul à intervalles réguliers jusqu'à atteindre son plafond. Les unités sortent du bâtiment et entrent dans le Townhall.
+
+| Romain | Gaulois | Plafond | Toutes les | Nécessite |
+|---|---|---|---|---|
+| Recrue | Épéiste | 3 | 15 s | — |
+| Archer | Archer | 3 | 15 s | romain : amélioration de la forge |
+| Gladiateur | Porteur de hache | 2 | 20 s | amélioration de la forge |
+| Vétéran | Lancier | 1 | 30 s | amélioration de la forge |
+| Éclaireur | Cavalier | 1 | 45 s | amélioration de la forge |
+| Prétorien | Guerrière | 1 | 60 s | amélioration de la forge |
+| Prêtre | Druide | 1 | 60 s | temple |
+
+**Forge :** chaque unité qui en a besoin a son amélioration, la même que dans le jeu normal. Elle coûte 500 d'or et 30 s (archer romain, gladiateur, porteur de hache), 1000 d'or et 60 s (vétéran, lancier, éclaireur, cavalier) ou 1200 d'or et 60 s (prétorien, guerrière). L'amélioration est définitive.
+
+**Taverne :** chaque niveau d'amélioration augmente de 1 le plafond d'un type d'unité, jusqu'à 3 niveaux par unité.
+
+| Amélioration | Or | Durée |
+|---|---|---|
+| Recrues / épéistes | 300 | 60 s |
+| Archers, gladiateurs / porteurs de hache | 400 | 60 s |
+| Vétérans / lanciers, éclaireurs / cavaliers | 800 | 90 s |
+| Prétoriens / guerrières | 1000 | 120 s |
+| Prêtres / druides | 1000 | 50 s |
+
+**Arène :** l'entraînement coûte 500 d'or et 100 de nourriture, dure 60 s et fait monter **toutes vos unités militaires d'un niveau**, héros compris, jusqu'au niveau 20. Il peut être répété sans limite, un à la fois.
+
+### Bénédictions de la déesse {#mj-blessings}
+Après chaque vague repoussée, la déesse vous offre **3 cadeaux au hasard** et vous en choisissez un :
+- Or (200) ou nourriture (100).
+- Troupes : infanterie, archers et, à partir de la semaine 2, unités d'élite de la caserne ; prêtres ou druides du temple ; gardes de l'arène. Elles ne sont proposées que si vous possédez le bâtiment d'où elles sortent.
+- Soins.
+- 2 niveaux pour vos guerriers.
+- +20 de population.
+- 10 % de réduction sur les constructions (une seule fois).
+- Retarder la prochaine vague d'un jour.
+- Débloquer la taverne, le temple ou l'arène.
+- **Trésor du héros :** un objet pour votre héros (jusqu'à 8).
+- **Bonus du héros**, chacun une seule fois : « Lame bénie » (+10 en attaque), « Bouclier divin » (+10 en défense) et « Vigueur des dieux » (+200 de santé maximale). Ils sont perdus si vous changez de carte.
+
+### Vagues {#mj-waves}
+Chaque jour (1 minute), une vague arrive par l'un des points d'entrée de la carte et marche sur votre Townhall. La première arrive au bout de 30 s. Le calendrier avance en jours, semaines et mois (« Mois 1, semaine 2, jour 3 »).
+
+**Chaque semaine, une race différente attaque**, tirée au hasard et jamais la même deux semaines de suite. Les vagues grossissent chaque jour et ajoutent de nouvelles troupes au fil des semaines. Le **jour 7** (qui dure 2 minutes), son chef arrive avec une escorte :
+
+| Race | Troupes | Chef (jour 7) |
+|---|---|---|
+| Teutons | Épéistes et archers teutons, cavaliers teutons et loups | Loups teutons (3, +1 toutes les 2 semaines) |
+| Romains | Recrue, Archer, Gladiateur, Vétéran, Éclaireur, Prétorien | Éléphant de guerre (+1 chaque semaine) |
+| Gaulois | Épéiste, Archer, Porteur de hache, Lancier, Cavalier, Guerrière | Seigneur viking (+1 toutes les 2 semaines) |
+| Ibères | Milicien, Archer, Défenseur, Frondeur, Cavalerie | Montagnards (4, +1 toutes les 2 semaines) |
+
+Les assaillants sont de niveau 1 la première semaine et gagnent 3 niveaux par semaine complète. Les chefs ont des niveaux supplémentaires.
+
+### Zone de jeu {#mj-area}
+Comme sur la carte *Defenders*, **vos unités meurent si elles sortent de l'anneau de pierres**.
 
 ## Et bien d'autres changements non documentés... {#more}

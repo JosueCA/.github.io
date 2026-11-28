@@ -70,6 +70,15 @@ Questa MOD non è compatibile al 100 % con le avventure. Per goderti l'esperienz
    - [Altro](#other)
 1. [Correzioni al bioma invernale](#sec8)
 1. [Colori dei giocatori](#sec9)
+1. [Modalità di gioco Majesty](#sec10)
+   - [Come iniziare](#mj-start)
+   - [Obiettivo](#mj-goal)
+   - [Costruire](#mj-build)
+   - [Rendite](#mj-income)
+   - [Produzione automatica](#mj-production)
+   - [Benedizioni della dea](#mj-blessings)
+   - [Ondate](#mj-waves)
+   - [Area di gioco](#mj-area)
 
 ---
 
@@ -279,7 +288,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/gaxeman.png" class="icono" alt="Lanciatore d'ascia" loading="lazy"><span>Lanciatore d'ascia</span></span> | 280 | 16–24 | slash | 2 | 0 | 80 | — | danno di violazione |
 | <span class="unidad"><img src="/capturas/iconos/gspearman.png" class="icono" alt="Lanciere" loading="lazy"><span>Lanciere</span></span> | 300 | 16–24, x1,5 contro Cavalleria | pierce | 6 | 6 | 80 | — | capacità difensiva, danno diffuso |
 | <span class="unidad"><img src="/capturas/iconos/ghorseman.png" class="icono" alt="Cavaliere" loading="lazy"><span>Cavaliere</span></span> | 380 | 20–28 | slash | 0 | 0 | 140 | — | assalto |
-| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Guerriera" loading="lazy"><span>Guerriera</span></span> | 340 | 18–36 | slash | 0 | 8 | 80 | — | attacco del vampiro |
+| <span class="unidad"><img src="/capturas/iconos/gwfighter.png" class="icono" alt="Guerriera" loading="lazy"><span>Guerriera</span></span> | 320 | 18–36 | slash | 0 | 8 | 80 | — | attacco del vampiro |
 | <span class="unidad"><img src="/capturas/iconos/gdruid.png" class="icono" alt="Druido" loading="lazy"><span>Druido</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/gvikinglord.png" class="icono" alt="Lord Vichingo" loading="lazy"><span>Lord Vichingo</span></span> | 3000 | 42–84 | slash | 6 | 6 | 80 | — | libertà, assalto |
 | <span class="unidad"><img src="/capturas/iconos/ieliteguard.png" class="icono" alt="Guardia scelta" loading="lazy"><span>Guardia scelta</span></span> | 350 | 18–28 | slash | 6 | 6 | 80 | — | capacità difensiva, abilità di attacco |
@@ -301,7 +310,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante da guerra" loading="lazy"><span>Elefante da guerra</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | libertà, danno di violazione |
 
 ### Elefante da guerra {#war-elephant}
-- Le unità a distanza infliggono x1,25 contro gli Elefanti da guerra
+- Infligge x1,5 di danno contro il Lord Vichingo
 
 ---
 
@@ -479,5 +488,103 @@ Ridisegno dei colori dei giocatori per massimizzarne la distinzione visiva ed ev
 | id11 | ![](/capturas/colores/id11_old.png) | `#C40DC6` | ![](/capturas/colores/id11.png) | `#FF44CC` |
 | id12 | ![](/capturas/colores/id12_old.png) | `#9F9A00` | ![](/capturas/colores/id12.png) | `#CC0055` |
 | id13 | ![](/capturas/colores/id13_old.png) | `#808080` | ![](/capturas/colores/id13.png) | `#111111` |
+
+## 11. Modalità di gioco Majesty {#sec10}
+
+Una modalità di sopravvivenza ispirata a *Majesty* e ai *roguelike*. Inizi con un solo Townhall al centro della mappa e costruisci la tua città edificio dopo edificio, nell'ordine che preferisci, mentre ogni giorno arriva un'ondata nemica. Dopo ogni ondata superata, la dea ti offre doni per andare avanti.
+
+### Come iniziare {#mj-start}
+«Strategia» → «Configurazione» → «Mappa predefinita» → **Majesty J1**. Si gioca in singolo.
+
+Esiste anche una versione in rete per 2 giocatori, **Majesty J2**: ogni giocatore ha il suo Townhall, la sua dea e le sue unità, ed entrambi si difendono dalle stesse ondate.
+
+### Obiettivo {#mj-goal}
+- **Vittoria:** resistere 52 settimane e sconfiggere il capo dell'ultima settimana con tutta la sua ondata.
+- **Sconfitta:** il nemico conquista il tuo Townhall o il tuo eroe muore.
+
+Inizi con 1500 d'oro, 100 di cibo e il tuo eroe dentro il Townhall: Cesare con i Romani, Larax con i Galli. L'eroe non può guidare truppe, ma riceve oggetti e benedizioni dalla dea.
+
+### Costruire {#mj-build}
+Seleziona il Townhall e premi **Costruisci** (tasto `E`). L'architetto offre gli edifici sbloccati che puoi pagare e che non hanno raggiunto il loro limite. Scelto un edificio, questo segue il mouse: **bianco** se c'è spazio, **rosso** se non c'è. Clicca sul terreno per posizionarlo; clic destro o `Esc` per annullare.
+
+Si può costruire solo dentro l'**area di costruzione**, il cerchio segnato da un anello di pietre intorno al Townhall.
+
+| Edificio | Oro | Lavori | Limite | Disponibile |
+|---|---|---|---|---|
+| Casa | 150 | 30 s | 3 | dall'inizio |
+| Campo | 200 | 15 s | 10 | dall'inizio |
+| Caserma | 1000 | 45 s | 2 | dall'inizio |
+| Torre | 600 | 30 s | 10 | dall'inizio |
+| Fabbro | 500 | 60 s | 1 | dall'inizio |
+| Taverna | 500 | 40 s | 1 | benedizione della dea |
+| Tempio | 800 | 60 s | 1 | benedizione della dea |
+| Arena | 800 | 60 s | 1 | benedizione della dea |
+
+- Gli edifici costruiti **non possono essere distrutti né persi**: ciò che costruisci dura tutta la partita.
+- Non hanno i soliti comandi (addestrare, migliorare, riparare). Le truppe arrivano da sole (vedi *Produzione automatica*). Eccezioni: la torre si può riparare, e il fabbro, la taverna e l'arena hanno i propri miglioramenti.
+- Le torri di questa modalità infliggono il triplo dei danni delle torri normali.
+
+### Rendite {#mj-income}
+Ogni minuto incassi:
+- **Casa:** 30 d'oro.
+- **Campo:** 10 di cibo.
+- **Taverna:** 40 d'oro.
+
+### Produzione automatica {#mj-production}
+Finché possiedi una caserma (o un tempio), ogni tipo di unità compare da solo a intervalli regolari fino a raggiungere il suo tetto. Le unità escono dall'edificio ed entrano nel Townhall.
+
+| Romano | Gallo | Tetto | Ogni | Richiede |
+|---|---|---|---|---|
+| Astato | Guerriero con spadone | 3 | 15 s | — |
+| Arciere | Arciere | 3 | 15 s | romano: miglioramento del fabbro |
+| Gladiatore | Lanciatore d'ascia | 2 | 20 s | miglioramento del fabbro |
+| Principe | Lanciere | 1 | 30 s | miglioramento del fabbro |
+| Esploratore | Cavaliere | 1 | 45 s | miglioramento del fabbro |
+| Pretoriano | Guerriera | 1 | 60 s | miglioramento del fabbro |
+| Sacerdote | Druido | 1 | 60 s | tempio |
+
+**Fabbro:** ogni unità che lo richiede ha il suo miglioramento, lo stesso del gioco normale. Costa 500 d'oro e 30 s (arciere romano, gladiatore, lanciatore d'ascia), 1000 d'oro e 60 s (principe, lanciere, esploratore, cavaliere) o 1200 d'oro e 60 s (pretoriano, guerriera). Il miglioramento è permanente.
+
+**Taverna:** ogni livello di miglioramento alza di 1 il tetto di un tipo di unità, fino a 3 livelli per unità.
+
+| Miglioramento | Oro | Tempo |
+|---|---|---|
+| Astati / guerrieri con spadone | 300 | 60 s |
+| Arcieri, gladiatori / lanciatori d'ascia | 400 | 60 s |
+| Principi / lancieri, esploratori / cavalieri | 800 | 90 s |
+| Pretoriani / guerriere | 1000 | 120 s |
+| Sacerdoti / druidi | 1000 | 50 s |
+
+**Arena:** l'addestramento costa 500 d'oro e 100 di cibo, dura 60 s e fa salire **di 1 livello tutte le tue unità militari**, eroe compreso, fino al livello 20. Si può ripetere senza limiti, uno alla volta.
+
+### Benedizioni della dea {#mj-blessings}
+Dopo ogni ondata superata, la dea ti offre **3 doni a caso** e ne scegli uno:
+- Oro (200) o cibo (100).
+- Truppe: fanteria, arcieri e, dalla settimana 2, unità d'élite della caserma; sacerdoti o druidi del tempio; guardie dell'arena. Vengono offerte solo se possiedi l'edificio da cui escono.
+- Cure.
+- 2 livelli per i tuoi guerrieri.
+- +20 di popolazione.
+- 10 % di sconto sulle costruzioni (una sola volta).
+- Ritardare di un giorno la prossima ondata.
+- Sbloccare la taverna, il tempio o l'arena.
+- **Tesoro dell'eroe:** un oggetto per il tuo eroe (fino a 8).
+- **Bonus dell'eroe**, ognuno una sola volta: «Lama benedetta» (+10 attacco), «Scudo divino» (+10 difesa) e «Vigore degli dei» (+200 salute massima). Si perdono se cambi mappa.
+
+### Ondate {#mj-waves}
+Ogni giorno (1 minuto) arriva un'ondata da uno dei punti d'ingresso della mappa e marcia contro il tuo Townhall. La prima arriva dopo 30 s. Il calendario avanza per giorni, settimane e mesi («Mese 1, settimana 2, giorno 3»).
+
+**Ogni settimana attacca una razza diversa**, scelta a caso e mai la stessa per due settimane di fila. Le ondate crescono ogni giorno e aggiungono nuove truppe con il passare delle settimane. Il **giorno 7** (lungo 2 minuti) arriva il suo capo con la scorta:
+
+| Razza | Truppe | Capo (giorno 7) |
+|---|---|---|
+| Teutoni | Guerrieri e arcieri teutoni, cavalieri teutoni e lupi | Lupi teutoni (3, +1 ogni 2 settimane) |
+| Romani | Astato, Arciere, Gladiatore, Principe, Esploratore, Pretoriano | Elefante da guerra (+1 ogni settimana) |
+| Galli | Guerriero con spadone, Arciere, Lanciatore d'ascia, Lanciere, Cavaliere, Guerriera | Lord Vichingo (+1 ogni 2 settimane) |
+| Iberi | Miliziano, Arciere, Difensore, Fromboliere, Cavalleria | Montanari (4, +1 ogni 2 settimane) |
+
+Gli attaccanti sono di livello 1 la prima settimana e guadagnano 3 livelli per ogni settimana completa. I capi hanno livelli extra.
+
+### Area di gioco {#mj-area}
+Come nella mappa *Defenders*, **le tue unità muoiono se escono dall'anello di pietre**.
 
 ## E molti altri cambiamenti non documentati... {#more}
