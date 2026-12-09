@@ -88,6 +88,227 @@ footer {
   text-decoration: none;
   border: none;
 }
+
+.visor-js .lightbox:target {
+  display: none;
+}
+
+html.visor-abierto,
+html.visor-abierto body {
+  overflow: hidden;
+}
+
+.visor {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  background: rgba(0, 0, 0, 0.94);
+  color: #fff;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.visor[hidden] {
+  display: none;
+}
+
+.visor button {
+  font-family: inherit;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.visor button[hidden] {
+  display: none;
+}
+
+.visor button:focus-visible {
+  outline: 2px solid #d9a6c9;
+  outline-offset: 2px;
+}
+
+.visor-barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  padding: 8px 12px 0 20px;
+}
+
+.visor-contador {
+  font-size: 15px;
+  opacity: 0.8;
+  font-variant-numeric: tabular-nums;
+}
+
+.visor-cerrar {
+  width: 48px;
+  height: 48px;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.visor-escena {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  padding: 0 72px;
+  touch-action: pan-y pinch-zoom;
+}
+
+.visor-imagen {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.8);
+  transition: opacity 0.2s ease;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.visor.cargando .visor-imagen {
+  opacity: 0.35;
+}
+
+.visor-nav {
+  position: absolute;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin-top: -28px;
+  border-radius: 50%;
+  font-size: 44px;
+  line-height: 52px;
+  background: rgba(255, 255, 255, 0.12) !important;
+  transition: background 0.2s ease;
+}
+
+.visor-nav:hover {
+  background: rgba(255, 255, 255, 0.25) !important;
+}
+
+.visor-anterior {
+  left: 8px;
+}
+
+.visor-siguiente {
+  right: 8px;
+}
+
+.visor-pie {
+  flex: none;
+  margin: 8px 16px 0;
+  font-size: 15px;
+  text-align: center;
+  color: #ddd;
+}
+
+.visor-tira {
+  display: flex;
+  flex: none;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 16px 14px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
+
+.visor-tira::before,
+.visor-tira::after {
+  content: "";
+  margin: auto;
+}
+
+.visor-mini {
+  flex: none;
+  padding: 0 !important;
+  border-radius: 4px;
+  overflow: hidden;
+  opacity: 0.5;
+  outline: 2px solid transparent;
+  transition: opacity 0.2s ease, outline-color 0.2s ease;
+}
+
+.visor-mini img {
+  display: block;
+  width: 96px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.visor-mini:hover {
+  opacity: 0.85;
+}
+
+.visor-mini.activa {
+  opacity: 1;
+  outline-color: #d9a6c9;
+}
+
+@media (max-width: 640px), (max-height: 500px) {
+  .visor-escena {
+    padding: 0;
+  }
+
+  .visor-nav {
+    width: 44px;
+    height: 44px;
+    margin-top: -22px;
+    font-size: 36px;
+    line-height: 40px;
+    background: rgba(0, 0, 0, 0.45) !important;
+  }
+
+  .visor-anterior {
+    left: 4px;
+  }
+
+  .visor-siguiente {
+    right: 4px;
+  }
+
+  .visor-pie {
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  .visor-tira {
+    gap: 6px;
+    padding: 8px 10px 10px;
+  }
+
+  .visor-mini img {
+    width: 64px;
+    height: 42px;
+  }
+}
+
+@media (max-height: 420px) {
+  .visor-pie {
+    display: none;
+  }
+
+  .visor-tira {
+    padding-top: 4px;
+    padding-bottom: 6px;
+  }
+
+  .visor-mini img {
+    width: 52px;
+    height: 34px;
+  }
+}
+
 /* --- Tiras de animación de los feedbacks de especialidad --- */
 img.fbstrip {
   display: block;
@@ -444,10 +665,65 @@ a.boton.secundario:hover {
 
 @media (max-width: 640px) {
   section#main_content {
-    padding: 24px 16px;
+    padding: 64px 16px 24px; /* el banner baja 38px sobre el contenido */
   }
 
   .proyectos {
     grid-template-columns: 1fr;
+  }
+}
+
+/* --- Móvil ---
+   mobile.css / non-screen.css del tema fijan el ancho a 640px (pensados para
+   viewport=640); con width=device-width desbordan, así que no se cargan y aquí
+   se adapta lo necesario. */
+@media (max-width: 640px) {
+  a#forkme_banner {
+    display: none;
+  }
+
+  div.shell {
+    width: auto;
+    margin: 0 12px;
+  }
+
+  /* las colas del tema sobresalen 31px a cada lado: usar las pequeñas */
+  header span.left-tail,
+  header span.right-tail {
+    width: 19px;
+    height: 10px;
+    bottom: -10px;
+    background-image: url(../images/ribbon-tail-sprite-2x.png);
+  }
+
+  header span.left-tail {
+    left: 0;
+  }
+
+  header span.right-tail {
+    right: 0;
+    background-position: -19px 0;
+  }
+
+  header h1 {
+    font-size: 1.8em;
+    padding: 12px 12px 0;
+  }
+
+  section#main_content img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* tablas anchas: scroll horizontal propio en vez de ensanchar la página */
+  section#main_content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  footer span.ribbon-inner a {
+    font-size: 26px;
+    overflow-wrap: anywhere;
   }
 }
