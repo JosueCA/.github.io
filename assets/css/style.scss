@@ -376,10 +376,11 @@ span.unidad {
   gap: 8px;
 }
 
-img.icono {
+section#main_content img.icono {
   flex: 0 0 auto;
   height: 48px;
   width: auto;
+  max-width: none;
   image-rendering: pixelated;
 }
 
